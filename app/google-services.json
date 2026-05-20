@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "377598789048",
+    "project_id": "lab7a-syalwina",
+    "storage_bucket": "lab7a-syalwina.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377598789048:android:45983c66b446d40a11bb4d",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_syalwina"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqd3bV3H1ZHEvLVeTRlWsu_uFbMuN_7Ng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
